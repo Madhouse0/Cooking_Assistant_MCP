@@ -1,0 +1,20 @@
+[
+  {
+    "id": "shakshuka",
+    "name": "Shakshuka",
+    "time": 25,
+    "diet": "vegetarian",
+    "base_servings": 2,
+    "ingredients": [
+      { "name": "egg", "amount": 4, "unit": "pcs" },
+      { "name": "tomato", "amount": 3, "unit": "pcs" },
+      { "name": "onion", "amount": 1, "unit": "pcs" }
+    ],
+    "steps": [
+      "Chop the onion and tomatoes.",
+      "Sauté onion until soft.",
+      "Add tomatoes and simmer for 10 minutes.",
+      "Crack eggs into the sauce and cook until set."
+    ]
+  }
+]
